@@ -88,37 +88,37 @@
 
 :root {
   --radius: 0.875rem;
-  /* Paper, ink and pencil: teal-to-green gradient and AnySchool yellow on warm exercise-book paper */
+  /* Paper, ink and pencil: orange-to-pink gradient and AnySchool yellow on warm exercise-book paper */
   --background: oklch(0.985 0.012 92);
-  --foreground: oklch(0.24 0.035 195);
+  --foreground: oklch(0.25 0.035 20);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.24 0.035 195);
+  --card-foreground: oklch(0.25 0.035 20);
   --popover: var(--card);
   --popover-foreground: var(--card-foreground);
-  --primary: oklch(0.45 0.09 195);
+  --primary: oklch(0.5 0.19 10);
   --primary-foreground: oklch(0.99 0.008 92);
   --secondary: oklch(0.955 0.028 92);
-  --secondary-foreground: oklch(0.24 0.035 195);
+  --secondary-foreground: oklch(0.25 0.035 20);
   --muted: oklch(0.955 0.028 92);
-  --muted-foreground: oklch(0.46 0.03 195);
-  --accent: oklch(0.945 0.035 180);
-  --accent-foreground: oklch(0.32 0.07 195);
+  --muted-foreground: oklch(0.46 0.03 20);
+  --accent: oklch(0.95 0.035 40);
+  --accent-foreground: oklch(0.36 0.11 15);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: oklch(0.9 0.025 92);
   --input: oklch(0.88 0.03 92);
-  --ring: oklch(0.45 0.09 195);
-  --ink: oklch(0.33 0.065 195);
-  --gradient-brand: linear-gradient(135deg, oklch(0.46 0.095 205), oklch(0.52 0.125 160));
+  --ring: oklch(0.5 0.19 10);
+  --ink: oklch(0.32 0.09 5);
+  --gradient-brand: linear-gradient(135deg, oklch(0.57 0.185 42), oklch(0.54 0.21 5));
   --ink-foreground: oklch(0.975 0.015 92);
   --sun: oklch(0.875 0.165 92);
   --sun-deep: oklch(0.7 0.15 80);
-  --sun-foreground: oklch(0.24 0.035 195);
+  --sun-foreground: oklch(0.25 0.035 20);
   --paper: oklch(0.995 0.004 92);
   --success: oklch(0.55 0.14 152);
   --margin-line: oklch(0.72 0.15 20);
   --rule: oklch(0.88 0.04 245);
-  --grid-line: color-mix(in oklab, var(--ink-foreground) 10%, transparent);
+  --grid-line: color-mix(in oklab, var(--ink-foreground) 12%, transparent);
   --shadow-paper: 0 30px 60px -25px color-mix(in oklab, var(--ink) 55%, transparent), 0 2px 0 0 color-mix(in oklab, var(--ink) 8%, transparent);
   --shadow-card: 0 12px 30px -18px color-mix(in oklab, var(--ink) 35%, transparent);
   --chart-1: oklch(0.646 0.222 41.116);
