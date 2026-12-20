@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- This app is the landing page only; shop, school, account and legal links go to the live site through the `SITE` constant in `src/components/landing/data.ts`. Why: one place to repoint links when the page moves onto the real domain.
+- Page copy, categories, products and FAQs live in `src/components/landing/data.ts`, not in the section components. Why: content changes stay out of layout code.
