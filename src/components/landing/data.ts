@@ -97,6 +97,11 @@ export const products: Product[] = [
   { id: 826, brand: "Bostik", name: "White Craft Glue – Acid Free – 100ml", price: "49.99", from: false, image: craftGlue.url },
 ];
 
+/** Shown as small price cards beside the sample list at the top of the page. */
+export const heroProducts = [425, 3575, 2705].flatMap((id) =>
+  products.filter((product) => product.id === id),
+);
+
 export const steps = [
   {
     title: "Fill your cart or send your list",

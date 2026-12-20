@@ -67,9 +67,9 @@ export function Assurances() {
 export function SchoolFinder() {
   return (
     <section className="bg-sun text-sun-foreground">
-      <div className="mx-auto grid max-w-6xl gap-6 px-5 py-12 lg:grid-cols-2 lg:items-center lg:py-14">
-        <div className="flex items-start gap-4">
-          <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-ink text-sun">
+      <div className="mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)] gap-6 px-5 py-12 lg:grid-cols-2 lg:items-center lg:py-14">
+        <div className="flex items-start gap-3 sm:gap-4">
+          <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-ink text-sun">
             <School className="size-6" aria-hidden />
           </span>
           <div>
