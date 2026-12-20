@@ -9,7 +9,7 @@ import { Logo } from "./SiteHeader";
 export function FinalCta() {
   return (
     <section className="px-5 pb-16 lg:pb-24">
-      <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2rem] bg-primary px-6 py-14 text-center text-primary-foreground sm:px-12 lg:py-20">
+      <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2rem] bg-brand-gradient px-6 py-14 text-center text-primary-foreground sm:px-12 lg:py-20">
         <div className="grid-squares absolute inset-0" aria-hidden />
         <div className="relative">
           <h2 className="mx-auto max-w-2xl text-4xl font-extrabold leading-[1.02] sm:text-5xl lg:text-6xl">

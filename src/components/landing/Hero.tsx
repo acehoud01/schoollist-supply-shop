@@ -43,7 +43,7 @@ function StationeryList() {
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-ink text-ink-foreground">
+    <section className="relative overflow-hidden bg-brand-gradient text-ink-foreground">
       <div className="grid-squares absolute inset-0" aria-hidden />
       <div className="relative mx-auto grid max-w-6xl gap-24 px-5 pb-20 pt-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-10 lg:pb-28 lg:pt-20">
         <div>

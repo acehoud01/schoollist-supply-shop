@@ -117,7 +117,7 @@ const trustLinks = [
 
 export function SafePayment() {
   return (
-    <section className="relative overflow-hidden bg-ink text-ink-foreground">
+    <section className="relative overflow-hidden bg-brand-gradient text-ink-foreground">
       <div className="grid-squares absolute inset-0" aria-hidden />
       <div className="relative mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-2 lg:py-24">
         <div>
